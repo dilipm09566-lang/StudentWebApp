@@ -1,0 +1,3 @@
+a.	git init
+b.	git add .
+c.	git commit -m "First project commit - Student WebApp"
